@@ -1,10 +1,10 @@
 {
   "bookTitle": "자이스토리 중학 국어 문학 독해 + 문학 용어 3",
   "subtitle": "페이지별·문단별 내용 이해 문답집 (지문 근거 포함)",
-  "updatedAt": "2026-12-09 21:03:59 KST",
-  "pageCount": 4,
-  "totalParagraphs": 13,
-  "totalQA": 29,
+  "updatedAt": "2026-12-09 21:04:27 KST",
+  "pageCount": 8,
+  "totalParagraphs": 24,
+  "totalQA": 51,
   "pages": [
     {
       "page": 10,
@@ -53,6 +53,54 @@
       "summary": "〈구부러진 길〉을 예로 들어 시에서 화자와 중심 대상을 찾는 과정과 각 행의 의미를 단계별로 해설한 특강 페이지입니다.",
       "paragraphCount": 4,
       "qaCount": 8
+    },
+    {
+      "page": 15,
+      "file": "data/pages/p015.json",
+      "part": "Ⅰ 시",
+      "step": "STEP Ⅰ 화자, 중심 대상 찾기",
+      "day": "Day 01",
+      "type": "문제 풀이 특강",
+      "title": "문제 풀이 특강 — 〈구부러진 길〉 선택지 근거 확인",
+      "summary": "〈구부러진 길〉의 01~03번 문제에서 각 선택지가 옳거나 틀린 이유를 시의 행을 근거로 확인하는 풀이 특강입니다.",
+      "paragraphCount": 2,
+      "qaCount": 5
+    },
+    {
+      "page": 16,
+      "file": "data/pages/p016.json",
+      "part": "Ⅰ 시",
+      "step": "STEP Ⅰ 화자, 중심 대상 찾기",
+      "day": "Day 01",
+      "type": "작품 지문",
+      "title": "백두산을 오르며 — 정호승",
+      "summary": "화자 '우리들'이 눈보라 치는 백두산을 오르며 시련 속에서도 함께 살아갈 날들을 생각하는 모습을 그린 현대시입니다.",
+      "paragraphCount": 3,
+      "qaCount": 5
+    },
+    {
+      "page": 18,
+      "file": "data/pages/p018.json",
+      "part": "Ⅰ 시",
+      "step": "STEP Ⅰ 화자, 중심 대상 찾기",
+      "day": "Day 01",
+      "type": "문학 용어 특강",
+      "title": "문학 용어 특강 01 — 화자, 중심 대상, 청자",
+      "summary": "시적 화자의 개념과 드러나는 4가지 방식(표면적/이면적 화자, 시인=화자 / 시인≠화자), 그리고 중심 대상과 청자의 개념을 예시와 함께 정리한 페이지입니다.",
+      "paragraphCount": 3,
+      "qaCount": 7
+    },
+    {
+      "page": 19,
+      "file": "data/pages/p019.json",
+      "part": "Ⅰ 시",
+      "step": "STEP Ⅰ 화자, 중심 대상 찾기",
+      "day": "Day 01",
+      "type": "문학 용어+어휘 테스트",
+      "title": "문학 용어+어휘 테스트 — Day 01 확인 지문",
+      "summary": "한용운 〈사랑하는 까닭〉, 정지용 〈종달새〉, 나희덕 〈귀뚜라미〉를 통해 화자·청자·중심 대상과 표면적 화자를 점검하고 Day 01 어휘를 확인하는 페이지입니다.",
+      "paragraphCount": 3,
+      "qaCount": 5
     }
   ]
 }
