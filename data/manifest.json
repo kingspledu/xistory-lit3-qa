@@ -1,0 +1,58 @@
+{
+  "bookTitle": "자이스토리 중학 국어 문학 독해 + 문학 용어 3",
+  "subtitle": "페이지별·문단별 내용 이해 문답집 (지문 근거 포함)",
+  "updatedAt": "2026-12-09 21:03:59 KST",
+  "pageCount": 4,
+  "totalParagraphs": 13,
+  "totalQA": 29,
+  "pages": [
+    {
+      "page": 10,
+      "file": "data/pages/p010.json",
+      "part": "Ⅰ 시",
+      "step": "",
+      "day": "단원 도입",
+      "type": "단원 도입",
+      "title": "Ⅰ 시 — 현대시·고전 시가 도입",
+      "summary": "시의 개념과 시를 감상하기 위한 3가지 핵심 독해 요소, 그리고 현대시와 고전 시가의 구분을 안내하는 페이지입니다.",
+      "paragraphCount": 3,
+      "qaCount": 7
+    },
+    {
+      "page": 11,
+      "file": "data/pages/p011.json",
+      "part": "Ⅰ 시",
+      "step": "STEP Ⅰ 화자, 중심 대상 찾기",
+      "day": "STEP 안내",
+      "type": "STEP 안내",
+      "title": "STEP Ⅰ 화자, 중심 대상 찾기 — 핵심 개념",
+      "summary": "시의 내용을 이해하는 첫 단계인 '화자'와 '중심 대상'의 개념, 찾아야 하는 이유, 그리고 찾는 구체적인 방법을 정리한 페이지입니다.",
+      "paragraphCount": 3,
+      "qaCount": 8
+    },
+    {
+      "page": 12,
+      "file": "data/pages/p012.json",
+      "part": "Ⅰ 시",
+      "step": "STEP Ⅰ 화자, 중심 대상 찾기",
+      "day": "Day 01",
+      "type": "작품 지문",
+      "title": "구부러진 길 — 이준관",
+      "summary": "화자 '나'가 구부러진 길에서 만나는 정겨운 풍경과, 그 구부러진 길처럼 시련을 겪으며 가족과 이웃을 품고 살아온 사람들에 대한 애정을 드러낸 현대시입니다.",
+      "paragraphCount": 3,
+      "qaCount": 6
+    },
+    {
+      "page": 13,
+      "file": "data/pages/p013.json",
+      "part": "Ⅰ 시",
+      "step": "STEP Ⅰ 화자, 중심 대상 찾기",
+      "day": "Day 01",
+      "type": "지문 이해 특강",
+      "title": "지문 이해 특강 — 〈구부러진 길〉 화자·중심 대상 찾기",
+      "summary": "〈구부러진 길〉을 예로 들어 시에서 화자와 중심 대상을 찾는 과정과 각 행의 의미를 단계별로 해설한 특강 페이지입니다.",
+      "paragraphCount": 4,
+      "qaCount": 8
+    }
+  ]
+}

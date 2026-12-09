@@ -1,0 +1,117 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>자이스토리 문학 독해+문학 용어 3 · 문단별 이해 문답집</title>
+  <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Mobile topbar -->
+    <header class="mobile-bar">
+      <button id="menuToggle" class="icon-btn" aria-label="목차 열기">☰ 목차</button>
+      <div class="mobile-title">자이스토리 문학 3 문답집</div>
+      <div id="mobileProgress" class="pill-badge">0p</div>
+    </header>
+
+    <!-- Sidebar -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand-tag">NEW 자이스토리 중학 국어</div>
+        <h1 class="brand-title">문학 독해 + 문학 용어 3</h1>
+        <p class="brand-sub">문단별 이해 질문과 지문 근거 답안</p>
+
+        <div class="stats-grid">
+          <div class="stat-box">
+            <span class="stat-num" id="statPages">0</span>
+            <span class="stat-label">업데이트 페이지</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" id="statQA">0</span>
+            <span class="stat-label">문단 문답</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num" id="statChecked">0</span>
+            <span class="stat-label">학습 완료</span>
+          </div>
+        </div>
+        <div class="updated-meta" id="updatedAt">불러오는 중...</div>
+      </div>
+
+      <div class="sidebar-controls">
+        <input id="searchInput" type="search" class="search-input" placeholder="페이지 번호, 작품명, 용어 검색..." />
+        <div class="filter-row" id="partFilters">
+          <button class="filter-chip active" data-part="all">전체</button>
+          <button class="filter-chip" data-part="Ⅰ 시">Ⅰ 시</button>
+          <button class="filter-chip" data-part="Ⅱ 소설·극 문학">Ⅱ 소설·극</button>
+          <button class="filter-chip" data-part="Ⅲ 수필">Ⅲ 수필</button>
+        </div>
+        <select id="typeFilter" class="type-select" aria-label="페이지 유형 필터">
+          <option value="all">모든 학습 유형</option>
+          <option value="단원 도입">단원 도입</option>
+          <option value="STEP 안내">STEP 안내</option>
+          <option value="작품 지문">작품 지문</option>
+          <option value="지문 이해 특강">지문 이해 특강</option>
+          <option value="문제 풀이 특강">문제 풀이 특강</option>
+          <option value="문학 용어 특강">문학 용어 특강</option>
+          <option value="문학 용어+어휘 테스트">문학 용어+어휘 테스트</option>
+        </select>
+      </div>
+
+      <nav id="pageList" class="page-list" aria-label="페이지 목록"></nav>
+    </aside>
+
+    <div id="backdrop" class="backdrop"></div>
+
+    <!-- Main content -->
+    <main class="main-content">
+      <div id="welcomeState" class="empty-state hidden">
+        <h2>페이지를 준비하고 있습니다</h2>
+        <p>페이지별 문단 이해 질문과 답을 순서대로 업데이트하는 중입니다. 잠시 후 새로고침해 보세요.</p>
+      </div>
+
+      <article id="pageView" class="page-view hidden">
+        <div class="page-topbar">
+          <div class="breadcrumb" id="pageBreadcrumb"></div>
+          <div class="nav-btns">
+            <button id="prevPageBtn" class="btn btn-ghost">← 이전 페이지</button>
+            <button id="nextPageBtn" class="btn btn-ghost">다음 페이지 →</button>
+          </div>
+        </div>
+
+        <header class="page-hero">
+          <div class="hero-badges">
+            <span class="page-num-badge" id="pageNumBadge">p.12</span>
+            <span class="type-badge" id="pageTypeBadge">작품 지문</span>
+            <span class="day-badge" id="pageDayBadge">Day 01</span>
+          </div>
+          <h2 class="page-title" id="pageTitle"></h2>
+          <p class="page-summary" id="pageSummary"></p>
+
+          <div class="study-toolbar">
+            <button id="revealAllBtn" class="btn btn-primary">정답 모두 보기</button>
+            <button id="hideAllBtn" class="btn btn-secondary">정답 모두 가리기</button>
+            <label class="toggle-label">
+              <input type="checkbox" id="showEvidenceToggle" checked />
+              <span>지문 근거 함께 표시</span>
+            </label>
+          </div>
+        </header>
+
+        <section id="paragraphsContainer" class="paragraphs-container"></section>
+
+        <footer class="page-footer-nav">
+          <button id="prevPageBtnBottom" class="btn btn-secondary">← 이전 페이지</button>
+          <span id="pageFooterInfo" class="footer-info"></span>
+          <button id="nextPageBtnBottom" class="btn btn-primary">다음 페이지 →</button>
+        </footer>
+      </article>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
