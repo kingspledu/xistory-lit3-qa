@@ -225,6 +225,8 @@ function renderPage(data) {
         const tag = item.tag || "";
         const tagClass = tag.includes("상징") || tag.includes("함축")
           ? "tag-symbol"
+          : tag.includes("문항") || tag.includes("문제")
+          ? "tag-problem"
           : tag.includes("행")
           ? "tag-line"
           : "";
@@ -239,6 +241,11 @@ function renderPage(data) {
         </div>
         <div class="answer-box hidden">
           <p class="qa-a"><span class="a-badge">A.</span><span>${escapeHtml(item.a)}</span></p>
+          ${
+            item.explanation
+              ? `<div class="qa-explanation"><strong>상세 해설:</strong> ${escapeHtml(item.explanation)}</div>`
+              : ""
+          }
           ${
             item.evidence
               ? `<div class="qa-evidence ${state.showEvidence ? "" : "hidden"}"><strong>지문 근거:</strong> ${escapeHtml(item.evidence)}</div>`
