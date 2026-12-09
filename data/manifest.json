@@ -1,10 +1,10 @@
 {
   "bookTitle": "자이스토리 중학 국어 문학 독해 + 문학 용어 3",
   "subtitle": "페이지별·문단별 내용 이해 문답집 (지문 근거 포함)",
-  "updatedAt": "2026-12-09 21:46:31 KST",
+  "updatedAt": "2026-12-09 21:46:54 KST",
   "pageCount": 151,
-  "totalParagraphs": 530,
-  "totalQA": 1371,
+  "totalParagraphs": 536,
+  "totalQA": 1402,
   "pages": [
     {
       "page": 10,
@@ -267,8 +267,8 @@
       "type": "문학 용어+어휘 테스트",
       "title": "문학 용어+어휘 테스트 (Day 03)",
       "summary": "박팽년의 시조, 한용운의 <꿈과 근심>, 윤선도의 <만흥> 제6수를 통해 시의 특징(함축성)과 운율(외형률·내재율)을 확인하고, 핵심 어휘의 뜻을 점검하는 테스트 페이지이다.",
-      "paragraphCount": 4,
-      "qaCount": 11
+      "paragraphCount": 6,
+      "qaCount": 22
     },
     {
       "page": 32,
@@ -387,8 +387,8 @@
       "type": "문학 용어+어휘 테스트",
       "title": "문학 용어+어휘 테스트 — Day 04",
       "summary": "이육사의 <청포도>, 김영랑의 <땅거미>, 윤동주의 <무서운 시간>을 읽고 상황과 정서를 점검하며 Day 04의 핵심 어휘를 확인하는 테스트 페이지입니다.",
-      "paragraphCount": 4,
-      "qaCount": 11
+      "paragraphCount": 6,
+      "qaCount": 21
     },
     {
       "page": 42,
@@ -483,8 +483,8 @@
       "type": "문학 용어+어휘 테스트",
       "title": "문학 용어+어휘 테스트 (Day 05)",
       "summary": "맹사성의 〈강호사시가〉, 김시습의 〈영산가고〉, 이옥봉의 〈자술〉 세 작품을 읽고 고전 시가의 주제와 한시의 형식을 점검하며 핵심 어휘의 뜻을 확인하는 테스트 페이지입니다.",
-      "paragraphCount": 4,
-      "qaCount": 11
+      "paragraphCount": 6,
+      "qaCount": 21
     },
     {
       "page": 50,
