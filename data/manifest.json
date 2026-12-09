@@ -1,10 +1,10 @@
 {
   "bookTitle": "자이스토리 중학 국어 문학 독해 + 문학 용어 3",
   "subtitle": "페이지별·문단별 내용 이해 문답집 (지문 근거 포함)",
-  "updatedAt": "2026-12-09 21:56:47 KST",
-  "pageCount": 163,
-  "totalParagraphs": 577,
-  "totalQA": 1521,
+  "updatedAt": "2026-12-09 21:59:06 KST",
+  "pageCount": 169,
+  "totalParagraphs": 592,
+  "totalQA": 1562,
   "pages": [
     {
       "page": 10,
@@ -1771,6 +1771,18 @@
       "qaCount": 6
     },
     {
+      "page": 158,
+      "file": "data/pages/p158.json",
+      "part": "Ⅲ 수필",
+      "step": "STEP Ⅰ 중심 대상 찾기",
+      "day": "Day 19",
+      "type": "확인 문제",
+      "title": "확인 문제 — 〈봄〉 (01~03번)",
+      "summary": "〈봄〉의 중심 대상과 노년의 봄을 바라보는 글쓴이의 태도, 밀감나무 관찰을 통한 서술상 특징을 확인하는 01~03번 문항과 공식 정답·상세 해설입니다.",
+      "paragraphCount": 1,
+      "qaCount": 3
+    },
+    {
       "page": 159,
       "file": "data/pages/p159.json",
       "part": "Ⅲ 수필",
@@ -1795,6 +1807,18 @@
       "qaCount": 10
     },
     {
+      "page": 161,
+      "file": "data/pages/p161.json",
+      "part": "Ⅲ 수필",
+      "step": "STEP Ⅰ 중심 대상 찾기",
+      "day": "Day 19",
+      "type": "확인 문제",
+      "title": "확인 문제 — 〈길의 열매 집을 매단 골목길이여〉 (04~07번)",
+      "summary": "〈길의 열매 집을 매단 골목길이여〉의 중심 대상과 골목길에 대한 글쓴이의 긍정적 태도, 묘사·대비 등 서술상 특징을 확인하는 04~07번 문항과 공식 정답·상세 해설입니다.",
+      "paragraphCount": 2,
+      "qaCount": 4
+    },
+    {
       "page": 162,
       "file": "data/pages/p162.json",
       "part": "Ⅲ 수필",
@@ -1815,8 +1839,8 @@
       "type": "문학 용어+어휘 테스트",
       "title": "문학 용어+어휘 테스트 — Day 19",
       "summary": "박완서의 〈꽃 출석부 1〉, 장영희의 〈엄마의 눈물〉, 김용준의 〈매화〉 수필 지문을 통해 수필의 특징·종류·문체를 확인하고, '한적하다·대견하다·윤기·분투'의 어휘 뜻을 익힌다.",
-      "paragraphCount": 4,
-      "qaCount": 9
+      "paragraphCount": 6,
+      "qaCount": 16
     },
     {
       "page": 164,
@@ -1843,6 +1867,18 @@
       "qaCount": 8
     },
     {
+      "page": 166,
+      "file": "data/pages/p166.json",
+      "part": "Ⅲ 수필",
+      "step": "STEP Ⅱ 글쓴이의 생각, 태도 파악하기",
+      "day": "Day 20",
+      "type": "확인 문제",
+      "title": "확인 문제 — 〈어부〉 (01~03번)",
+      "summary": "〈어부〉의 우의적 비유(용·큰 물고기·작은 물고기)와 탐관오리 비판, 올바른 군주의 도리에 대한 글쓴이의 생각을 확인하는 01~03번 문항과 공식 정답·상세 해설입니다.",
+      "paragraphCount": 1,
+      "qaCount": 3
+    },
+    {
       "page": 167,
       "file": "data/pages/p167.json",
       "part": "Ⅲ 수필",
@@ -1867,6 +1903,18 @@
       "qaCount": 8
     },
     {
+      "page": 169,
+      "file": "data/pages/p169.json",
+      "part": "Ⅲ 수필",
+      "step": "STEP Ⅱ 글쓴이의 생각, 태도 파악하기",
+      "day": "Day 20",
+      "type": "확인 문제",
+      "title": "확인 문제 — 〈가난한 날의 행복〉 (04~07번)",
+      "summary": "〈가난한 날의 행복〉에서 중로의 여인 일화를 통해 전달하는 진정한 행복의 의미와 남편의 '손길'이 지닌 가치를 확인하는 04~07번 문항과 공식 정답·상세 해설입니다.",
+      "paragraphCount": 2,
+      "qaCount": 4
+    },
+    {
       "page": 170,
       "file": "data/pages/p170.json",
       "part": "Ⅲ 수필",
@@ -1887,8 +1935,8 @@
       "type": "문학 용어+어휘 테스트",
       "title": "문학 용어+어휘 테스트 — 〈병자일기〉, 〈자전거 여행〉, 〈남시보에 답함〉",
       "summary": "일기(〈병자일기〉), 기행문(〈자전거 여행〉), 편지(〈남시보에 답함〉)의 실제 지문을 읽고 수필의 갈래적 특징과 Day 20 핵심 어휘의 쓰임을 확인하는 페이지이다.",
-      "paragraphCount": 4,
-      "qaCount": 9
+      "paragraphCount": 6,
+      "qaCount": 15
     },
     {
       "page": 172,
@@ -1915,6 +1963,18 @@
       "qaCount": 8
     },
     {
+      "page": 174,
+      "file": "data/pages/p174.json",
+      "part": "Ⅲ 수필",
+      "step": "STEP Ⅲ 서술상 특징 파악하기",
+      "day": "Day 21",
+      "type": "확인 문제",
+      "title": "확인 문제 — 〈감탄과 연민〉 (01~03번)",
+      "summary": "〈감탄과 연민〉의 중심 화제와 비유·시 인용·통념 반박 등 서술상 특징을 확인하는 01~03번 문항과 공식 정답·상세 해설입니다.",
+      "paragraphCount": 1,
+      "qaCount": 3
+    },
+    {
       "page": 175,
       "file": "data/pages/p175.json",
       "part": "Ⅲ 수필",
@@ -1939,6 +1999,18 @@
       "qaCount": 10
     },
     {
+      "page": 177,
+      "file": "data/pages/p177.json",
+      "part": "Ⅲ 수필",
+      "step": "STEP Ⅲ 서술상 특징 파악하기",
+      "day": "Day 21",
+      "type": "확인 문제",
+      "title": "확인 문제 — 〈접과기〉 (04~07번)",
+      "summary": "〈접과기〉의 배나무 접붙이기 경험과 아버지의 가르침, '선친'에 대한 그리움, 글을 쓴 목적('경계')을 확인하는 04~07번 문항과 공식 정답·상세 해설입니다.",
+      "paragraphCount": 2,
+      "qaCount": 4
+    },
+    {
       "page": 178,
       "file": "data/pages/p178.json",
       "part": "Ⅲ 수필",
@@ -1959,8 +2031,8 @@
       "type": "문학 용어+어휘 테스트",
       "title": "문학 용어+어휘 테스트 — 설과 유추 작품 지문 (〈율정설〉, 〈촉견폐일설〉, 〈주뢰설〉)",
       "summary": "백문보의 〈율정설〉, 홍성민의 〈촉견폐일설〉, 이규보의 〈주뢰설〉 지문을 통해 설의 2단 구성과 유추의 원리를 확인하고 핵심 어휘를 점검하는 페이지이다.",
-      "paragraphCount": 4,
-      "qaCount": 11
+      "paragraphCount": 6,
+      "qaCount": 18
     }
   ]
 }
