@@ -14,8 +14,12 @@ def main():
     total_qa = 0
 
     for fp in files:
-        with open(fp, "r", encoding="utf-8") as f:
-            data = json.load(f)
+        try:
+            with open(fp, "r", encoding="utf-8") as f:
+                data = json.load(f)
+        except Exception as e:
+            print(f"Skipping temporarily invalid JSON {os.path.basename(fp)}: {e}")
+            continue
         p_count = len(data.get("paragraphs", []))
         q_count = sum(len(p.get("qa", [])) for p in data.get("paragraphs", []))
         total_paragraphs += p_count
