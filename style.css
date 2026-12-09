@@ -540,6 +540,30 @@ body {
   flex-shrink: 0;
 }
 
+.qa-tag {
+  display: inline-block;
+  font-size: 11px;
+  font-weight: 800;
+  padding: 2px 8px;
+  border-radius: 999px;
+  margin-right: 6px;
+  vertical-align: 1px;
+  background: var(--primary-soft);
+  color: var(--primary);
+}
+
+.qa-tag.tag-symbol {
+  background: #f3e8ff;
+  color: #7e22ce;
+  border: 1px solid #e9d5ff;
+}
+
+.qa-tag.tag-line {
+  background: var(--amber-soft);
+  color: var(--amber);
+  border: 1px solid #fde68a;
+}
+
 .answer-toggle {
   flex-shrink: 0;
   border: 1px solid #c7d2fe;

@@ -221,11 +221,20 @@ function renderPage(data) {
     const checkKey = `p${data.page}-${para.id || pIdx}`;
     const isChecked = state.checkedSet.has(checkKey);
     const qaHtml = (para.qa || [])
-      .map(
-        (item, qIdx) => `
+      .map((item, qIdx) => {
+        const tag = item.tag || "";
+        const tagClass = tag.includes("상징") || tag.includes("함축")
+          ? "tag-symbol"
+          : tag.includes("행")
+          ? "tag-line"
+          : "";
+        const tagHtml = tag
+          ? `<span class="qa-tag ${tagClass}">${escapeHtml(tag)}</span>`
+          : "";
+        return `
       <div class="qa-item" data-qa="${pIdx}-${qIdx}">
         <div class="qa-question-row">
-          <p class="qa-q"><span class="q-badge">Q${qIdx + 1}.</span><span>${escapeHtml(item.q)}</span></p>
+          <p class="qa-q"><span class="q-badge">Q${qIdx + 1}.</span><span>${tagHtml}${escapeHtml(item.q)}</span></p>
           <button class="answer-toggle" type="button">정답 보기</button>
         </div>
         <div class="answer-box hidden">
@@ -237,8 +246,8 @@ function renderPage(data) {
           }
         </div>
       </div>
-    `
-      )
+    `;
+      })
       .join("");
 
     html += `
